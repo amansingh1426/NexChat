@@ -20,4 +20,6 @@ jobs:
           node --check backend/src/lib/socket.js
           node --check backend/src/controllers/message.controller.js
           npx --yes prettier@3.5.3 --debug-check backend/src/lib/presence.js backend/tests/*.js
+          (cd backend && npm audit --audit-level=high)
+          (cd frontend && npm audit --audit-level=high)
           docker build -t nexchat .
