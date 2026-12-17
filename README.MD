@@ -1,4 +1,19 @@
-﻿# NexChat
+# NexChat
+
+[![CI](https://github.com/amansingh1426/NexChat/actions/workflows/ci.yml/badge.svg)](https://github.com/amansingh1426/NexChat/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+Send direct messages to every connected tab of a recipient. Presence is local to a single Node process. Messages use MongoDB for persistence.
+
+```mermaid
+flowchart TD
+    React --> Express
+    Express --> MongoDB
+    Express --> SocketIO
+    SocketIO --> Tabs[Authenticated sessions]
+```
+
+[Verification guide](docs/verification.md)
+
 
 A full-stack real-time chat platform built with React, Node.js, Express, MongoDB, and Socket.io.
 
@@ -81,3 +96,7 @@ From the project root:
 npm run build
 npm run start
 ```
+
+## License and contact
+
+[MIT](LICENSE) for original code. External models, data and media retain their own terms. [Aman Kumar Singh](https://github.com/amansingh1426) · [Report an issue](https://github.com/amansingh1426/NexChat/issues)
